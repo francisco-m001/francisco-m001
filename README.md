@@ -65,8 +65,9 @@ A few public projects from my earlier work:
 
 | Project | Stack | Description |
 |:--------|:-----:|:------------|
-| [Il2cppSdkDumper](https://github.com/francisco-m001/Il2cppSdkDumper) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | IL2CPP SDK dumper |
-| [StealthyMonoInjector](https://github.com/francisco-m001/StealthyMonoInjector) | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) | Mono runtime DLL injector |
+| [il2cpp-sdk-generator](https://github.com/francisco-m001/il2cpp-sdk-generator) | ![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | Automated SDK generator for Unity IL2CPP binaries |
+| [mono-runtime-injector](https://github.com/francisco-m001/mono-runtime-injector) | ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black) | .NET assembly injector via Mono JIT hooking and PEB spoofing |
+| [kvm-memflow-rust](https://github.com/francisco-m001/kvm-memflow-rust) | ![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) | KVM-based memory introspection tool using memflow |
 | [opencode-mcp-tool-search](https://github.com/francisco-m001/opencode-mcp-tool-search) | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | MCP tool search integration |
 
 ---
