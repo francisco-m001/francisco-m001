@@ -2,7 +2,7 @@
 
 # Francisco
 
-**Founder @ [sellhub.cx](https://sellhub.cx) & [moneymotion.io](https://moneymotion.io)**
+**Founder @ [Emergente Labs](https://emergentelabs.com)**
 
 [![X](https://img.shields.io/badge/@francisco__m001-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/francisco_m001)
 [![Website](https://img.shields.io/badge/sellhub.cx-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sellhub.cx)
@@ -14,10 +14,8 @@
 
 I build products that handle real money and real scale. Currently running two companies:
 
-**sellhub.cx** -- SaaS storefront platform that lets merchants launch and manage digital storefronts.
+**emergentelabs.com** -- A tech house responsible for modern SaaS platforms.
 Built with TypeScript, Effect-TS, and modern infrastructure.
-
-**moneymotion.io** -- Fintech payments platform for processing transactions and moving money.
 
 ---
 
